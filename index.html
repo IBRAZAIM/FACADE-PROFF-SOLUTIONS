@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACADE DOORS — Премиальные входные двери | Продажа и установка</title>
+    <meta name="description" content="Входные двери премиального качества. Стальные двери с терморазрывом, итальянская фурнитура, бесплатный замер и установка за 1 день.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">FACADE<span>DOORS</span></a>
+            <ul class="nav-links">
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#features">Преимущества</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Бесплатный замер</a>
+            <button class="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#catalog">Каталог</a>
+        <a href="#features">Преимущества</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="img/hero-bg.png" alt="Премиальные двери">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge" data-anim>Премиальные входные двери</div>
+            <h1 data-anim data-anim-delay="1">Двери, которые<br><em>защищают</em> и вдохновляют</h1>
+            <p data-anim data-anim-delay="2">Коллекция стальных входных дверей с терморазрывом от ведущих производителей. Итальянская фурнитура, гарантия 10 лет.</p>
+            <div class="hero-btns" data-anim data-anim-delay="3">
+                <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+                <a href="#contact" class="btn btn-outline">Бесплатный замер</a>
+            </div>
+            <div class="hero-stats" data-anim>
+                <div>
+                    <div class="hero-stat-num">1200+</div>
+                    <div class="hero-stat-label">Установленных дверей</div>
+                </div>
+                <div>
+                    <div class="hero-stat-num">10 лет</div>
+                    <div class="hero-stat-label">Гарантия на двери</div>
+                </div>
+                <div>
+                    <div class="hero-stat-num">1 день</div>
+                    <div class="hero-stat-label">Монтаж под ключ</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section id="catalog" class="section">
+        <div class="container">
+            <div class="section-header center" data-anim>
+                <div class="section-tag">Каталог</div>
+                <h2 class="section-title">Входные двери</h2>
+                <p class="section-subtitle">Каждая дверь — это сочетание инженерной мысли, безопасности и эстетики. Подберём идеальную модель под ваш проект.</p>
+            </div>
+            <div class="filter-bar" data-anim>
+                <button class="filter-btn active" data-filter="all">Все модели</button>
+                <button class="filter-btn" data-filter="entrance">Входные стальные</button>
+            </div>
+            <div class="catalog-grid" id="catalogGrid"></div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header center" data-anim>
+                <div class="section-tag">Почему мы</div>
+                <h2 class="section-title">Наши преимущества</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-anim data-anim-delay="1">
+                    <div class="feature-icon">🛡</div>
+                    <h4>Максимальная защита</h4>
+                    <p>Сталь от 2 мм, итальянские замки Mottura и Cisa, IV класс взломостойкости</p>
+                </div>
+                <div class="feature-card" data-anim data-anim-delay="2">
+                    <div class="feature-icon">❄️</div>
+                    <h4>Терморазрыв</h4>
+                    <p>Полный терморазрыв предотвращает промерзание. Эксплуатация до -45°C</p>
+                </div>
+                <div class="feature-card" data-anim data-anim-delay="3">
+                    <div class="feature-icon">⚡</div>
+                    <h4>Монтаж за 1 день</h4>
+                    <p>Собственные бригады мастеров с опытом 10+ лет. Чистый монтаж без пыли</p>
+                </div>
+                <div class="feature-card" data-anim data-anim-delay="1">
+                    <div class="feature-icon">📐</div>
+                    <h4>Бесплатный замер</h4>
+                    <p>Приедем в удобное время с каталогом и образцами материалов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-banner">
+                <div class="about-img" data-anim>
+                    <img src="img/door2.png" alt="Шоурум FACADE DOORS">
+                </div>
+                <div class="about-text" data-anim data-anim-delay="1">
+                    <div class="section-tag">О компании</div>
+                    <h2>Опыт и качество — наш стандарт</h2>
+                    <p>FACADE DOORS — это команда экспертов в сфере безопасности и дизайна входных групп. Мы работаем напрямую с фабриками-производителями, что гарантирует лучшие цены и оригинальность каждого изделия.</p>
+                    <ul class="about-list">
+                        <li>Прямые поставки от производителей</li>
+                        <li>Сертифицированная продукция ГОСТ</li>
+                        <li>Гарантия 10 лет на все двери</li>
+                        <li>Собственная служба монтажа</li>
+                        <li>Пост-гарантийное обслуживание</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Связаться с нами</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div data-anim>
+                    <div class="section-tag">Связаться с нами</div>
+                    <h2 class="section-title">Закажите бесплатный замер</h2>
+                    <p class="section-subtitle" style="margin-bottom: 32px;">Наш эксперт приедет с каталогом, поможет подобрать дверь и рассчитает стоимость.</p>
+                    <div class="contact-info-card">
+                        <h4>Телефон</h4>
+                        <p><a href="tel:+77001234567">+7 (700) 123-45-67</a></p>
+                    </div>
+                    <div class="contact-info-card">
+                        <h4>Адрес шоурума</h4>
+                        <p>г. Алматы, пр. Абая 150</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <h4>Режим работы</h4>
+                        <p>Пн-Сб: 09:00 — 19:00</p>
+                    </div>
+                </div>
+                <div class="form-card" data-anim data-anim-delay="1">
+                    <h3>Оставить заявку</h3>
+                    <p class="form-sub">Перезвоним в течение 15 минут</p>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Имя</label>
+                                <input type="text" id="name" placeholder="Ваше имя" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="doorType">Тип двери</label>
+                            <select id="doorType">
+                                <option>Входная стальная</option>
+                                <option>С терморазрывом</option>
+                                <option>Премиум-класс</option>
+                                <option>Не определился — нужна консультация</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="msg">Комментарий</label>
+                            <textarea id="msg" placeholder="Ваши пожелания или вопросы" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">FACADE<span>DOORS</span></a>
+                    <p>Премиальные входные двери с установкой. Безопасность и дизайн для вашего дома.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Каталог</h5>
+                    <a href="#catalog">Входные стальные</a>
+                    <a href="#catalog">С терморазрывом</a>
+                    <a href="#catalog">Премиум-класс</a>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Компания</h5>
+                    <a href="#about">О нас</a>
+                    <a href="#features">Преимущества</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Контакты</h5>
+                    <a href="tel:+77001234567">+7 (700) 123-45-67</a>
+                    <a href="#">г. Алматы, пр. Абая 150</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FACADE DOORS. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PRODUCT MODAL -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <div class="modal-top">
+                <div class="modal-gallery">
+                    <img id="modalImg" src="" alt="Дверь">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-cat" id="modalCat"></div>
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <div class="modal-price" id="modalPrice"></div>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <div class="modal-specs">
+                        <h4>Характеристики</h4>
+                        <div id="modalSpecs"></div>
+                    </div>
+                    <div class="modal-features-list">
+                        <h4>Особенности</h4>
+                        <div id="modalFeatures"></div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="#contact" class="btn btn-primary" onclick="closeModal()">Заказать замер</a>
+                        <a href="tel:+77001234567" class="btn btn-outline">Позвонить</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
